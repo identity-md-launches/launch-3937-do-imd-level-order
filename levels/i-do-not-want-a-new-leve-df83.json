@@ -1,0 +1,21 @@
+{
+  "id": "i-do-not-want-a-new-leve-df83",
+  "name": "Tower Canyon",
+  "description": "Packed blocks of the tallest towers, leaning high over deep street canyons.",
+  "theme": "harbor",
+  "seed": 330303,
+  "gridSize": 7,
+  "blockSize": 440,
+  "roadWidth": 100,
+  "buildingDensity": 1,
+  "treeDensity": 0.5,
+  "coins": 45,
+  "deliveries": 9,
+  "startTime": 80,
+  "timePerDelivery": 42,
+  "timeDecay": 2.5,
+  "minDistance": 3,
+  "traffic": 8,
+  "trafficGrowth": 1,
+  "grip": 1
+}
